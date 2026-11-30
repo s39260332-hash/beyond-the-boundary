@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Share Your Story | Beyond the Boundary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top-bar">
+    <a href="stories.html" class="back-link">&larr; Back to Stories</a>
+    <h2>Beyond the Boundary</h2>
+  </header>
+
+  <section class="stories-container">
+    <h1>Share Your Travel Anecdote</h1>
+    <p class="subtitle">Tell fellow travelers about a moment, detour, or place that stayed with you.</p>
+
+    <form name="travel-stories" method="POST" data-netlify="true" class="story-form">
+      <label for="author">Your Name or Pen Name</label>
+      <input type="text" id="author" name="author" placeholder="e.g., Samira" required>
+
+      <label for="location">Where Did This Happen?</label>
+      <input type="text" id="location" name="location" placeholder="e.g., Istanbul, Turkey" required>
+
+      <label for="title">Story Title</label>
+      <input type="text" id="title" name="title" placeholder="Give your anecdote a memorable title" required>
+
+      <label for="story">Your Story</label>
+      <textarea id="story" name="story" rows="8" placeholder="Write your full travel experience here..." required></textarea>
+
+      <button type="submit" class="enter-btn">Publish Story</button>
+    </form>
+  </section>
+</body>
+</html>
